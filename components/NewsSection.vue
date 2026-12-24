@@ -1,18 +1,16 @@
 <template>
-  <section id="news" class="relative z-10 p-6 mt-4 border rounded-lg shadow-md bg-gradient-to-br from-white to-primary-50/80 backdrop-blur-md bg-opacity-60 border-primary-100">
-    <div class="circle-deep-green w-60 h-60 rounded-full absolute z-[-1] bottom-4 left-0 transform -translate-x-1/2"></div>
-    <div class="circle-deep-green w-60 h-60 rounded-full absolute z-[-1] top-1/2 right-0 transform translate-x-1/4"></div>
-    <div class="relative z-10">
-      <h2 class="inline-block px-4 py-2 mb-6 text-base font-bold border rounded bg-primary-50 border-primary-200">News</h2>
+  <section id="news" class="profile-panel" tabindex="-1">
+    <div>
+      <h2 class="section-title">News</h2>
       
-      <ul class="space-y-3 list-disc list-inside">
-        <li v-for="(item, index) in paginatedNews" :key="index">
-          <span class="font-semibold">{{ item.date }}:</span> <span v-html="item.content"></span>
+      <ul class="news-list">
+        <li v-for="item in paginatedNews" :key="item.content">
+          <span class="news-date">{{ item.date }}</span> <span v-html="item.content"></span>
         </li>
       </ul>
 
       <!-- Pagination Controls -->
-      <div class="flex items-center justify-center gap-2 mt-6" v-if="totalPages > 1">
+      <div class="news-pages" v-if="totalPages > 1" role="group" aria-label="News pages">
         <!-- Previous Button -->
         <button 
           @click="currentPage--" 
@@ -25,8 +23,10 @@
 
         <!-- Page Numbers -->
         <button
-          v-for="page in displayedPages"
+          v-for="page in totalPages"
           :key="page"
+          :aria-label="'News page ' + page"
+          :aria-current="page === currentPage ? 'page' : undefined"
           @click="currentPage = page"
           class="px-3 py-1 text-sm font-medium border rounded transition-colors"
           :class="currentPage === page 
@@ -54,7 +54,7 @@
 import { ref, computed } from 'vue'
 
 const currentPage = ref(1)
-const itemsPerPage = 8
+const itemsPerPage = 4
 
 const newsItems = [
   { date: 'Aug 2026', content: 'Our paper <b>Expectation, Backlash, Recovery, and Excitement: How Model Releases Shape Reddit Perceptions of Conversational AI Systems</b> accepted to <b>EMNLP 2026</b> Main Conference &mdash; explore the <a class="insist" href="/p/upai">interactive paper companion</a>' },
@@ -80,46 +80,4 @@ const paginatedNews = computed(() => {
   return newsItems.slice(start, end)
 })
 
-const displayedPages = computed(() => {
-  const pages = []
-  const maxPagesToShow = 5
-  
-  if (totalPages.value <= maxPagesToShow) {
-    // Show all pages if total is small
-    for (let i = 1; i <= totalPages.value; i++) {
-      pages.push(i)
-    }
-  } else {
-    // Always show first page
-    pages.push(1)
-    
-    // Calculate range around current page
-    let start = Math.max(2, currentPage.value - 1)
-    let end = Math.min(totalPages.value - 1, currentPage.value + 1)
-    
-    // Add ellipsis or pages after first
-    if (start > 2) {
-      pages.push('...')
-    }
-    
-    // Add middle pages
-    for (let i = start; i <= end; i++) {
-      if (i !== 1 && i !== totalPages.value) {
-        pages.push(i)
-      }
-    }
-    
-    // Add ellipsis or pages before last
-    if (end < totalPages.value - 1) {
-      pages.push('...')
-    }
-    
-    // Always show last page
-    if (totalPages.value > 1) {
-      pages.push(totalPages.value)
-    }
-  }
-  
-  return pages
-})
 </script>

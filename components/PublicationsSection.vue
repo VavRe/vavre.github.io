@@ -1,8 +1,7 @@
 <template>
-  <section id="publications" class="relative z-10 p-6 mb-4 border rounded-lg shadow-md bg-gradient-to-br from-white to-primary-50/80 backdrop-blur-md bg-opacity-60 border-primary-100">
-    <div class="circle-deep-green w-60 h-60 rounded-full absolute z-[-1] -bottom-52 right-0 transform -translate-x-1/2"></div>
-    <div class="relative z-10">
-      <h2 class="inline-block px-4 py-2 mb-6 text-base font-bold border rounded bg-primary-50 border-primary-200">Publications</h2>
+  <section id="publications" class="profile-panel" tabindex="-1">
+    <div>
+      <h2 class="section-title">Publications</h2>
       
 
       <div class="mb-4 pb-4 border-b border-gray-300">

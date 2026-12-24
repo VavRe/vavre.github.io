@@ -1,15 +1,14 @@
 <template>
-  <section id="blog" class="relative z-10 p-6 mt-4 border rounded-lg shadow-md bg-gradient-to-br from-white to-primary-50/80 backdrop-blur-md bg-opacity-60 border-primary-100">
-    <div class="circle-deep-green w-60 h-60 rounded-full absolute z-[-1] bottom-4 right-0 transform translate-x-1/2"></div>
-    <div class="relative z-10">
+  <section id="blog" class="profile-panel" tabindex="-1">
+    <div>
       <div class="flex items-center justify-between mb-6">
-        <h2 class="inline-block px-4 py-2 text-base font-bold border rounded bg-primary-50 border-primary-200">Latest Blog Posts</h2>
+        <h2 class="section-title flex-1 !mb-0 mr-4">Latest Blog Posts</h2>
         <NuxtLink to="/blog" class="text-sm font-medium text-primary-600 hover:text-primary-800 transition-colors">
-          View All <i class="fas fa-arrow-right ml-1"></i>
+          View all <span aria-hidden="true">→</span>
         </NuxtLink>
       </div>
       
-      <div v-if="posts && posts.length" class="grid gap-4 md:grid-cols-3">
+      <div v-if="posts && posts.length" class="blog-preview-grid">
         <article 
           v-for="post in posts.slice(0, 3)" 
           :key="post._path"
@@ -28,7 +27,7 @@
             <div class="flex-grow"></div>
             
             <div class="flex items-center justify-between text-xs text-gray-500">
-              <span><i class="far fa-calendar mr-1"></i>{{ formatDate(post.date) }}</span>
+              <span>{{ formatDate(post.date) }}</span>
               <span class="text-primary-600 font-medium">Read more →</span>
             </div>
           </NuxtLink>

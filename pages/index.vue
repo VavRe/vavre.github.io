@@ -1,152 +1,136 @@
 <template>
-  <div class="container mx-auto p-4 pt-[5rem] md:pt-4 flex flex-col md:flex-row md:items-start">
-    <!-- Mobile Menu Toggle -->
-    <div class="fixed top-0 left-0 z-40 self-stretch w-full px-2 py-4 bg-white border shadow-lg border-primary-50 md:hidden flex items-center justify-between">
-      <div class="z-50 ml-4 hamburger cursor-pointer" @click="toggleSidebar">
-        <i class="fas fa-bars fa-2x"></i>
-      </div>
-      <a href="/CV_Vahid_Rahimzadeh_Sep_2026.pdf" class="inline-block px-3 py-1.5 text-sm text-white transition duration-300 rounded bg-primary-600 hover:bg-primary-700 mr-4">
-        Download CV
-      </a>
-    </div>
+  <div class="profile-page">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="profile-layout">
+      <Sidebar :sections="sections" :active-section="activeSection" />
 
-    <!-- Sidebar -->
-    <Sidebar :isOpen="sidebarOpen" :activeSection="activeSection" @close="closeSidebar" />
+      <main id="content" class="profile-content" tabindex="-1">
+        <header id="about" class="profile-panel about-panel" tabindex="-1">
+          <div class="about-heading">
+            <div class="research-intro">
+              <p class="affiliation">
+                <a href="https://cysafelab.org/">CySafe Lab</a>
+                <span aria-hidden="true">/</span>
+                TU Delft
+              </p>
+              <h2>Safety in <span class="whitespace-nowrap">human–AI</span> interaction</h2>
+              <p class="supervision">
+                I’m a PhD candidate supervised by
+                <a class="professor" href="https://zsavvas.github.io/">Dr.&nbsp;Savvas Zannettou</a>
+                and <a class="professor" href="https://zhauniarovich.com/">Dr.&nbsp;Yury Zhauniarovich</a>.
+              </p>
+            </div>
+            <figure class="courtyard">
+              <img src="/kashan-courtyard.webp" width="900" height="450"
+                   alt="Ink sketch of a Kashan courtyard with a windcatcher, cypresses, and a reflecting pool">
+              <figcaption>
+                <span>A Kashan courtyard</span>
+                <span lang="fa" dir="rtl">کاشان</span>
+              </figcaption>
+            </figure>
+          </div>
 
-    <!-- Main Content -->
-    <section class="mt-4 md:w-3/4 md:ml-4 md:mt-0">
-      <!-- About Section -->
-      <header class="relative p-6 rounded-b-lg shadow-md bg-gradient-to-br from-white to-primary-50/50 backdrop-blur-md bg-opacity-70 z-10 border border-primary-100" id="about">
-        <div class="absolute right-0 h-40 transform -translate-x-1/2 rounded-full circle-deep-green w-60 -bottom-20"></div>
-        <div class="absolute left-0 w-40 h-40 transform -translate-x-1/2 rounded-full circle-deep-green -bottom-10"></div>
-        <div class="relative z-10">
-          <div class="mx-auto">
-            <div class="flex items-center justify-between mb-4">
-              <div class="flex items-center space-x-4 text-xl align-middle">
-                <a href="https://telegram.me/vavredev" class="text-gray-600 hover:text-gray-800">
-                  <i class="fab fa-telegram"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/vavre/" class="text-gray-600 hover:text-gray-800">
-                  <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://scholar.google.com/citations?user=CTiPTggAAAAJ&hl=en" class="text-gray-600 hover:text-gray-800">
-                  <i class="fas fa-graduation-cap"></i>
-                </a>
-                <a href="https://x.com/vavredev" class="text-gray-600 hover:text-gray-800">
-                  <i class="fab fa-twitter"></i>
-                </a>
-                <span class="text-sm text-gray-600 align-middle">
-                  Last Update: Aug 2026
-                </span>
-              </div>
-              <a href="/CV_Vahid_Rahimzadeh_Sep_2026.pdf" class="inline-block px-4 py-2 text-white transition duration-300 rounded bg-primary-600 hover:bg-primary-700">
-                Download CV
-              </a>
-            </div>
-            <div class="text-gray-700">
-              <p><i class="mr-2 fas fa-envelope"></i>vahyd@live.com</p>
-            </div>
-            <p class="mt-6 leading-relaxed text-gray-800">
-              I am a First-year PhD Candidate at <a href="https://cysafelab.org/" class="font-semibold insist">CySafe Lab</a>, TU Delft, supervised by <a href="https://zsavvas.github.io/" class="font-semibold insist">Dr. Savvas Zannettou</a> and <a class="font-semibold insist" href="https://zhauniarovich.com/">Dr. Yury Zhauniarovich</a>.
+          <div class="about-copy">
+            <p>
+              I study how people interact with conversational AI, how they perceive it, and how it affects
+              them. I also study how these systems behave, with the goal of making those interactions
+              safer. My background in engineering and my experience as an AI/software engineer shape
+              how I approach these questions.
             </p>
-            <p class="mt-4 leading-relaxed text-gray-800">
-              My research focuses on <span class="font-semibold insist">safety in human&ndash;AI interaction</span>, particularly Conversational AI Systems. I study how people interact with, perceive, and are affected by these systems, as well as the behavior of Conversational AI Systems themselves, with the goal of understanding and making these interactions safer. Grounded in a rigorous engineering background and professional experience as an AI/Software Engineer, I approach research with a builder's mindset.
+            <p>
+              My work has been published at ACL, EMNLP, NAACL, and AAAI ICWSM. I also serve as an
+              area chair, session chair, and reviewer for conferences including ACL, EMNLP, NeurIPS,
+              AAAI, and ECIR.
             </p>
-            <p class="mt-4 leading-relaxed text-gray-800">
-              My work has been published at ACL, EMNLP, NAACL, and AAAI ICWSM. I also regularly serve the research community as an Area Chair, Session Chair, and Reviewer for conferences including ACL, EMNLP, NeurIPS, AAAI, and ECIR.
-            </p>
-            <p class="mt-4 leading-relaxed text-gray-800">
-              On a personal note, I enjoy classic literature, especially Persian and Russian literature, and I was once a Dota 2 Immortal&mdash;a title I wear with mixed pride. Please don't hesitate to reach out if you see something interesting here :D I'm always open to new possibilities and experiences.
+            <p>
+              I’m from Kashan, Iran. I enjoy classic literature, especially Persian and Russian literature,
+              and I was once a Dota 2 Immortal—a title I wear with mixed pride. If something here
+              interests you, please <a class="professor" href="mailto:vahyd@live.com">get in touch</a>.
             </p>
           </div>
-        </div>
-      </header>
+          <div class="about-actions">
+            <a class="cv-link" href="/CV_Vahid_Rahimzadeh_Sep_2026.pdf" download>
+              Download CV <span aria-hidden="true">↓</span>
+            </a>
+            <a class="publications-link" href="#publications">Publications <span aria-hidden="true">↘</span></a>
+          </div>
+        </header>
 
-      <!-- News Section -->
-      <NewsSection />
-
-      <!-- Blog Preview Section -->
-      <BlogPreviewSection />
-
-      <!-- Education Section -->
-      <EducationSection />
-
-      <!-- Publications Section -->
-      <PublicationsSection />
-
-      <!-- Experiences Section -->
-      <ExperiencesSection />
-
-      <!-- Services Section -->
-      <ServicesSection />
-
-      <!-- Honors Section -->
-      <HonorsSection />
-
-      <!-- Skills Section -->
-      <SkillsSection />
-
-      <!-- Likes Section -->
-      <LikesSection />
-    </section>
+        <NewsSection />
+        <BlogPreviewSection />
+        <EducationSection />
+        <PublicationsSection />
+        <ExperiencesSection />
+        <ServicesSection />
+        <HonorsSection />
+        <SkillsSection />
+        <LikesSection />
+      </main>
+    </div>
   </div>
 </template>
 
 <script setup>
-const sidebarOpen = ref(false)
-const activeSection = ref('about')
-
-const toggleSidebar = () => {
-  sidebarOpen.value = !sidebarOpen.value
-}
-
-const closeSidebar = () => {
-  sidebarOpen.value = false
-}
-
-// Track active section on scroll
-const updateActiveSection = () => {
-  const sections = ['about', 'news', 'blog', 'education', 'publications', 'experiences', 'services', 'honors', 'skills', 'interests']
-  const scrollPosition = window.scrollY + 100
-  
-  for (const sectionId of sections) {
-    const section = document.getElementById(sectionId)
-    if (section) {
-      const sectionTop = section.offsetTop
-      const sectionBottom = sectionTop + section.offsetHeight
-      
-      if (scrollPosition >= sectionTop && scrollPosition < sectionBottom) {
-        activeSection.value = sectionId
-        break
-      }
-    }
-  }
-}
-
-// Close sidebar when clicking outside
-onMounted(() => {
-  // Add scroll listener
-  window.addEventListener('scroll', updateActiveSection)
-  updateActiveSection()
-  
-  document.addEventListener('click', (event) => {
-    if (sidebarOpen.value) {
-      const sidebar = document.querySelector('.sticky-sidebar')
-      const menuToggle = document.querySelector('.hamburger')
-      
-      if (sidebar && menuToggle) {
-        const isClickInsideSidebar = sidebar.contains(event.target)
-        const isClickInsideMenuToggle = menuToggle.contains(event.target)
-        
-        if (!isClickInsideSidebar && !isClickInsideMenuToggle) {
-          closeSidebar()
-        }
-      }
-    }
-  })
+useHead({
+  title: 'Vahid Rahimzadeh | CySafe Lab, TU Delft',
+  htmlAttrs: { lang: 'en' },
+  meta: [{
+    name: 'description',
+    content: 'Vahid Rahimzadeh is a PhD candidate at TU Delft studying safety in human–AI interaction. Research, publications, and academic CV.'
+  }]
 })
 
-onUnmounted(() => {
-  window.removeEventListener('scroll', updateActiveSection)
+const sections = [
+  { id: 'about', label: 'About me' },
+  { id: 'news', label: 'News' },
+  { id: 'blog', label: 'Blog' },
+  { id: 'education', label: 'Education' },
+  { id: 'publications', label: 'Publications' },
+  { id: 'experiences', label: 'Experiences' },
+  { id: 'services', label: 'Services' },
+  { id: 'honors', label: 'Honors and awards' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'interests', label: 'Interests' }
+]
+const activeSection = ref('about')
+let sectionElements = []
+let frame = 0
+
+function updateActiveSection() {
+  frame = 0
+  if (!sectionElements.length) return
+
+  const offset = parseFloat(getComputedStyle(sectionElements[0]).scrollMarginTop) + 2
+  let current = sectionElements[0]
+  for (const section of sectionElements) {
+    if (section.getBoundingClientRect().top > offset) break
+    current = section
+  }
+  if (Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight) {
+    // Short sections near the foot of the page can share the same final scroll position.
+    const linked = sectionElements.find(section => '#' + section.id === window.location.hash)
+    current = linked && linked.getBoundingClientRect().top >= offset - 2
+      ? linked : sectionElements[sectionElements.length - 1]
+  }
+  activeSection.value = current.id
+}
+
+function scheduleUpdate() {
+  if (!frame) frame = requestAnimationFrame(updateActiveSection)
+}
+
+onMounted(() => {
+  sectionElements = sections.map(({ id }) => document.getElementById(id)).filter(Boolean)
+  updateActiveSection()
+  window.addEventListener('scroll', scheduleUpdate, { passive: true })
+  window.addEventListener('resize', scheduleUpdate)
+  window.addEventListener('hashchange', scheduleUpdate)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('scroll', scheduleUpdate)
+  window.removeEventListener('resize', scheduleUpdate)
+  window.removeEventListener('hashchange', scheduleUpdate)
+  cancelAnimationFrame(frame)
 })
 </script>
