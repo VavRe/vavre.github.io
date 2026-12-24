@@ -19,6 +19,7 @@
               <h3 class="text-lg font-semibold text-primary-800 mb-2 hover:text-primary-600 transition-colors">
                 {{ post.title }}
               </h3>
+              <p v-if="post.demo" class="mb-1 text-xs text-gray-600">AI-generated example</p>
               <p class="text-sm text-gray-600 mb-3 line-clamp-2">
                 {{ post.description }}
               </p>
@@ -52,6 +53,7 @@ const { data: posts } = await useAsyncData('blog-preview', () =>
 const formatDate = (date) => {
   if (!date) return ''
   return new Date(date).toLocaleDateString('en-US', {
+    timeZone: 'UTC',
     year: 'numeric',
     month: 'short',
     day: 'numeric'

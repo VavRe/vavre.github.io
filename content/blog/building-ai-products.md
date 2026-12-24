@@ -1,4 +1,5 @@
 ---
+demo: true
 title: "Welcome to My Blog"
 description: "An introduction to my new blog where I'll share insights on AI, research, and technology"
 date: 2025-12-23

@@ -20,12 +20,12 @@
                 and <a class="professor" href="https://zhauniarovich.com/">Dr.&nbsp;Yury Zhauniarovich</a>.
               </p>
             </div>
-            <figure class="courtyard">
-              <img src="/kashan-courtyard.webp" width="900" height="450"
-                   alt="Ink sketch of a Kashan courtyard with a windcatcher, cypresses, and a reflecting pool">
+            <figure class="frontispiece">
+              <img src="/reading-waterline-small.webp" width="720" height="300"
+                   alt="A red binding thread crosses an open book between a Kashan courtyard, an Isfahan bridge, and Delft canal houses">
               <figcaption>
-                <span>A Kashan courtyard</span>
-                <span lang="fa" dir="rtl">کاشان</span>
+                <span>Kashan, Isfahan, Delft</span>
+                <span lang="fa" dir="rtl">از کاشان تا دلفت</span>
               </figcaption>
             </figure>
           </div>
@@ -42,11 +42,6 @@
               area chair, session chair, and reviewer for conferences including ACL, EMNLP, NeurIPS,
               AAAI, and ECIR.
             </p>
-            <p>
-              I’m from Kashan, Iran. I enjoy classic literature, especially Persian and Russian literature,
-              and I was once a Dota 2 Immortal—a title I wear with mixed pride. If something here
-              interests you, please <a class="professor" href="mailto:vahyd@live.com">get in touch</a>.
-            </p>
           </div>
           <div class="about-actions">
             <a class="cv-link" href="/CV_Vahid_Rahimzadeh_Sep_2026.pdf" download>
@@ -54,6 +49,16 @@
             </a>
             <a class="publications-link" href="#publications">Publications <span aria-hidden="true">↘</span></a>
           </div>
+          <aside class="reading-invitation" aria-label="Personal reading note">
+            <p>
+              I’m from Kashan, Iran. I studied engineering in Isfahan before coming to Delft.
+              It took a conversation about the novels on my shelf for me to see how a question
+              from Dostoevsky had followed me into the lab.
+            </p>
+            <NuxtLink to="/blog/the-book-id-already-read">
+              The book I’d already read <span aria-hidden="true">→</span>
+            </NuxtLink>
+          </aside>
         </header>
 
         <NewsSection />
@@ -90,7 +95,7 @@ const sections = [
   { id: 'services', label: 'Services' },
   { id: 'honors', label: 'Honors and awards' },
   { id: 'skills', label: 'Skills' },
-  { id: 'interests', label: 'Interests' }
+  { id: 'interests', label: 'Reading & interests' }
 ]
 const activeSection = ref('about')
 let sectionElements = []
