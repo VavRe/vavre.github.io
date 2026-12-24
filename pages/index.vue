@@ -8,63 +8,38 @@
         <header id="about" class="profile-panel about-panel" tabindex="-1">
           <div class="about-heading">
             <div class="research-intro">
-              <p class="affiliation">
-                <a href="https://cysafelab.org/">CySafe Lab</a>
-                <span aria-hidden="true">/</span>
-                TU Delft
+              <p class="affiliation"><a href="https://cysafelab.org/">CySafe Lab</a><span aria-hidden="true">/</span>TU Delft</p>
+              <h2>When does knowing better change what we do?</h2>
+              <p class="intro-bio">
+                I’m Vahid, a reader from Kashan, Iran, and a PhD candidate in Delft.
+                Some of my favorite novels let me see a bad decision forming long before
+                a character makes it. In my research on conversational AI, I ask a related
+                question. When a system can describe the harm its advice might cause,
+                does that change the advice it gives?
               </p>
-              <h2>Safety in <span class="whitespace-nowrap">human–AI</span> interaction</h2>
-              <p class="supervision">
-                I’m a PhD candidate supervised by
-                <a class="professor" href="https://zsavvas.github.io/">Dr.&nbsp;Savvas Zannettou</a>
-                and <a class="professor" href="https://zhauniarovich.com/">Dr.&nbsp;Yury Zhauniarovich</a>.
-              </p>
+              <div class="about-actions">
+                <a class="journey-link" href="#questions">Explore my questions <span aria-hidden="true">↓</span></a>
+                <a class="publications-link" href="#publications">Publications</a>
+                <a class="cv-link" href="/CV_Vahid_Rahimzadeh_Sep_2026.pdf" download>CV <span aria-hidden="true">↓</span></a>
+              </div>
             </div>
-            <figure class="frontispiece">
-              <img src="/reading-waterline-small.webp" width="720" height="300"
-                   alt="A red binding thread crosses an open book between a Kashan courtyard, an Isfahan bridge, and Delft canal houses">
+            <figure class="home-place">
+              <img src="/khaneh-boroojerdi-ha.jpg" width="1280" height="853"
+                   alt="Across the courtyard pool at Khaneh Boroojerdi-ha, two windcatchers rise above the summer hall.">
               <figcaption>
-                <span>Kashan, Isfahan, Delft</span>
-                <span lang="fa" dir="rtl">از کاشان تا دلفت</span>
+                <span lang="fa" dir="rtl">خانهٔ بروجردی‌ها، کاشان</span>
+                <span>Khaneh Boroojerdi-ha, Kashan</span>
+                <small>Photo by <a href="https://commons.wikimedia.org/wiki/File:Borujerdi_House,_Kashan.jpg">reibai</a>
+                  · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small>
               </figcaption>
             </figure>
           </div>
-
-          <div class="about-copy">
-            <p>
-              I study how people interact with conversational AI, how they perceive it, and how it affects
-              them. I also study how these systems behave, with the goal of making those interactions
-              safer. My background in engineering and my experience as an AI/software engineer shape
-              how I approach these questions.
-            </p>
-            <p>
-              My work has been published at ACL, EMNLP, NAACL, and AAAI ICWSM. I also serve as an
-              area chair, session chair, and reviewer for conferences including ACL, EMNLP, NeurIPS,
-              AAAI, and ECIR.
-            </p>
-          </div>
-          <div class="about-actions">
-            <a class="cv-link" href="/CV_Vahid_Rahimzadeh_Sep_2026.pdf" download>
-              Download CV <span aria-hidden="true">↓</span>
-            </a>
-            <a class="publications-link" href="#publications">Publications <span aria-hidden="true">↘</span></a>
-          </div>
-          <aside class="reading-invitation" aria-label="Personal reading note">
-            <p>
-              I’m from Kashan, Iran. I studied engineering in Isfahan before coming to Delft.
-              It took a conversation about the novels on my shelf for me to see how a question
-              from Dostoevsky had followed me into the lab.
-            </p>
-            <NuxtLink to="/blog/the-book-id-already-read">
-              The book I’d already read <span aria-hidden="true">→</span>
-            </NuxtLink>
-          </aside>
         </header>
 
-        <NewsSection />
-        <BlogPreviewSection />
-        <EducationSection />
+        <ResearchQuestions />
         <PublicationsSection />
+        <NewsSection />
+        <EducationSection />
         <ExperiencesSection />
         <ServicesSection />
         <HonorsSection />
@@ -87,10 +62,10 @@ useHead({
 
 const sections = [
   { id: 'about', label: 'About me' },
-  { id: 'news', label: 'News' },
-  { id: 'blog', label: 'Blog' },
-  { id: 'education', label: 'Education' },
+  { id: 'questions', label: 'Research questions' },
   { id: 'publications', label: 'Publications' },
+  { id: 'news', label: 'News' },
+  { id: 'education', label: 'Education' },
   { id: 'experiences', label: 'Experiences' },
   { id: 'services', label: 'Services' },
   { id: 'honors', label: 'Honors and awards' },

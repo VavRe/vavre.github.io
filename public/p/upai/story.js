@@ -600,6 +600,12 @@
         const node = buildChapter(chapter, data);
         if (node) mount.appendChild(node);
       });
+
+      // Chapter anchors first exist after their data loads.
+      const linkedChapter = document.getElementById(location.hash.slice(1));
+      if (linkedChapter && mount.contains(linkedChapter) && window.scrollY === 0) {
+        linkedChapter.scrollIntoView({ behavior: "instant" });
+      }
     } catch (error) {
       mount.innerHTML = `<p style="text-align:center;color:#c94835;">Story failed to load: ${esc(error.message)}</p>`;
       console.error(error);

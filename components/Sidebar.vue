@@ -35,7 +35,7 @@
           </li>
         </ul>
       </nav>
-      <p class="profile-copyright">© {{ new Date().getFullYear() }} Vahid Rahimzadeh</p>
+      <p id="blog" class="profile-copyright"><NuxtLink to="/blog">Blog archive</NuxtLink> · © {{ new Date().getFullYear() }} Vahid Rahimzadeh</p>
     </div>
   </aside>
 </template>
