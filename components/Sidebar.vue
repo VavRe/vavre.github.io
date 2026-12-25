@@ -21,8 +21,6 @@
         <div class="profile-networks">
           <a href="https://scholar.google.com/citations?user=CTiPTggAAAAJ&amp;hl=en">Google Scholar</a>
           <a href="https://www.linkedin.com/in/vavre/">LinkedIn</a>
-          <a href="https://telegram.me/vavredev">Telegram</a>
-          <a href="https://x.com/vavredev">X</a>
         </div>
       </div>
 
