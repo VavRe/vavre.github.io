@@ -24,7 +24,7 @@ const areas = [
   },
   {
     title: 'Tweaking and evaluating LLMs',
-    note: 'I have used them extensively in both academia and industry. QorfeChi, which I co-founded, hosts 100+ active businesses. In my research, I build benchmarks for LLM behavior and capabilities and use activation steering to study how models produce their answers.',
+    note: 'I have used them extensively in both academia and industry. QorfeChi, which I co-founded, hosts 100+ active businesses. In my research, I build benchmarks for LLM behavior and capabilities and use interpretability methods to study how models produce their answers.',
     tags: ['LangGraph', 'PyTorch', 'HarnessEngineering', 'Benchmarking', 'Safety', 'ActivationSteering', 'Interpretability']
   },
   { title: 'Working in non-conventional situations', note: 'Big teams across social science, policy, management, and engineering have taught me to ask what “simple” means in each field. I’m usually the optimist who thinks we can still make Friday.', tags: ['AcrossCultures', 'TightDeadlines', 'StayCurious'] },
