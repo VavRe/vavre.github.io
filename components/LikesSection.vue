@@ -51,7 +51,7 @@
 <script setup>
 const writers = [
   { label: 'Persian literature', names: ['Sadegh Hedayat'] },
-  { label: 'Russian literature', names: ['Fyodor Dostoevsky', 'Leo Tolstoy', 'Maxim Gorky'] },
+  { label: 'Russian literature', names: ['Fyodor Dostoevsky', 'Leo Tolstoy', 'Maxim Gorky', 'Mikhail Bulgakov', 'Anton Chekhov'] },
   { label: 'Other fiction and essays', names: ['Albert Camus', 'Cormac McCarthy', 'Milan Kundera', 'Charles Bukowski', 'Franz Kafka', 'Gabriel García Márquez', 'Émile Zola'] },
   { label: 'Philosophy and psychology', names: ['Friedrich Nietzsche', 'Jordan Peterson'] }
 ]
