@@ -8,5 +8,5 @@ export const profileSections = [
   { id: 'services', label: 'Academic service', persian: 'فعالیت‌های علمی', detail: 'arcade' },
   { id: 'honors', label: 'Honors & awards', persian: 'افتخارات و جوایز', detail: 'fanlight' },
   { id: 'skills', label: 'Skills', persian: 'مهارت‌ها', detail: 'roofline' },
-  { id: 'interests', label: 'Favorite writers', persian: 'نویسندگان محبوبم', detail: 'vessel' }
+  { id: 'interests', label: 'My corner', persian: 'گوشه', detail: 'vessel' }
 ] as const

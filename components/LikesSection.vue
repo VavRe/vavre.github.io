@@ -1,37 +1,72 @@
 <template>
   <section id="interests" class="profile-panel" tabindex="-1">
     <ProfileSectionTitle section-id="interests" />
-    <dl class="writer-list">
-      <div v-for="group in groups" :key="group.label">
+
+    <h3 class="corner-heading">On my bookshelf</h3>
+    <dl class="corner-list">
+      <div v-for="group in writers" :key="group.label">
         <dt>{{ group.label }}</dt>
-        <dd>{{ group.writers.join(' · ') }}</dd>
+        <dd>
+          <ul class="inline-list">
+            <li v-for="writer in group.names" :key="writer">{{ writer }}</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt>Favorite books</dt>
+        <dd>
+          <ul class="inline-list">
+            <li v-for="book in books" :key="book"><cite>{{ book }}</cite></li>
+          </ul>
+        </dd>
       </div>
     </dl>
-    <a class="insist goodreads-link" href="https://www.goodreads.com/user/show/158695195">My bookshelf on Goodreads <span aria-hidden="true">↗</span></a>
+    <p class="shelf-links">
+      I’m always happy to <a class="insist" href="mailto:vahyd@live.com">trade book recommendations</a>.
+      <a class="insist goodreads-link" href="https://www.goodreads.com/user/show/158695195">My bookshelf on Goodreads <span aria-hidden="true">↗</span></a>
+    </p>
+
+    <h3 class="corner-heading">Away from the bookshelf</h3>
+    <dl class="corner-list">
+      <div>
+        <dt>Podcasts</dt>
+        <dd>Andrew Huberman and Lex Fridman</dd>
+      </div>
+      <div>
+        <dt>Dota 2</dt>
+        <dd>I was once a Dota 2 Immortal—a title I wear with mixed pride.</dd>
+      </div>
+    </dl>
   </section>
 </template>
 
 <script setup>
-const groups = [
-  { label: 'Persian literature', writers: ['Sadegh Hedayat'] },
-  { label: 'Russian literature', writers: ['Fyodor Dostoevsky', 'Leo Tolstoy', 'Maxim Gorky'] },
-  { label: 'Other fiction and essays', writers: ['Albert Camus', 'Cormac McCarthy', 'Milan Kundera', 'Charles Bukowski', 'Franz Kafka', 'Gabriel García Márquez'] },
-  { label: 'Philosophy, science and conversation', writers: ['Friedrich Nietzsche', 'Jordan Peterson', 'Andrew Huberman', 'Lex Fridman'] }
+const writers = [
+  { label: 'Persian literature', names: ['Sadegh Hedayat'] },
+  { label: 'Russian literature', names: ['Fyodor Dostoevsky', 'Leo Tolstoy', 'Maxim Gorky'] },
+  { label: 'Other fiction and essays', names: ['Albert Camus', 'Cormac McCarthy', 'Milan Kundera', 'Charles Bukowski', 'Franz Kafka', 'Gabriel García Márquez', 'Émile Zola'] },
+  { label: 'Philosophy and psychology', names: ['Friedrich Nietzsche', 'Jordan Peterson'] }
 ]
+const books = ['Crime and Punishment', 'The Brothers Karamazov', 'The Death of Ivan Ilyich', 'Germinal', 'The Road']
 </script>
 
 <style scoped>
-.writer-list > div {
+.corner-heading { color: var(--ink); font: 600 1.15rem/1.4 var(--serif); }
+.shelf-links + .corner-heading { margin-top: 24px; }
+.corner-list > div {
   display: grid;
   grid-template-columns: minmax(9rem, .45fr) minmax(0, 1fr);
   gap: 6px 24px;
   padding: 10px 0;
   border-bottom: 1px solid var(--line);
 }
-.writer-list dt { color: var(--muted); font-size: .87rem; font-weight: 600; }
-.writer-list dd { color: var(--ink); font: 400 1.05rem/1.5 var(--serif); }
-.goodreads-link { display: inline-block; margin-top: 16px; font-size: .92rem; font-weight: 600; }
+.corner-list dt { color: var(--muted); font-size: .87rem; font-weight: 600; }
+.corner-list dd { color: var(--ink); font: 400 1.05rem/1.5 var(--serif); }
+.inline-list li { display: inline; }
+.inline-list li + li::before { content: ' · '; color: var(--muted); }
+.shelf-links { margin-top: 12px; font-size: .92rem; }
+.goodreads-link { display: inline-block; font-weight: 600; }
 @media (max-width: 550px) {
-  .writer-list > div { grid-template-columns: 1fr; gap: 2px; }
+  .corner-list > div { grid-template-columns: 1fr; gap: 2px; }
 }
 </style>

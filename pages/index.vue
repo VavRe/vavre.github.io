@@ -22,7 +22,7 @@
             </div>
             <figure class="courtyard">
               <img src="/khaneh-boroojerdi-ha.svg" width="620" height="379"
-                   alt="Outline of the pierced roof lantern, arched vents and stepped roof of Khaneh Boroojerdi-ha.">
+                   alt="Outline of the pierced roof lantern, arched vents and earthen terrace of Khaneh Boroojerdi-ha.">
               <figcaption>
                 <span>Khaneh Boroojerdi-ha, Kashan</span>
                 <span lang="fa" dir="rtl">خانهٔ بروجردی‌ها، کاشان</span>
@@ -43,8 +43,8 @@
               AAAI, and ECIR.
             </p>
             <p>
-              I’m from Kashan, Iran. I enjoy classic literature, especially Persian and Russian literature,
-              and I was once a Dota 2 Immortal—a title I wear with mixed pride. If something here
+              I’m from Kashan, Iran. I enjoy classic literature, especially Persian and Russian literature.
+              I’ve collected a few favorites in <a class="professor" href="#interests">my corner</a>. If something here
               interests you, please <a class="professor" href="mailto:vahyd@live.com">get in touch</a>.
             </p>
           </div>
