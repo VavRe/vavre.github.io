@@ -5,7 +5,7 @@
     <h3 class="corner-heading">On my bookshelf</h3>
     <dl class="corner-list">
       <div v-for="group in writers" :key="group.label">
-        <dt>{{ group.label }}</dt>
+        <dt>{{ group.label }}<template v-if="group.persian"> / <bdi lang="fa" dir="rtl">{{ group.persian }}</bdi></template></dt>
         <dd>
           <ul class="inline-list">
             <li v-for="writer in group.names" :key="writer">{{ writer }}</li>
@@ -50,7 +50,8 @@
 
 <script setup>
 const writers = [
-  { label: 'Persian literature', names: ['Sadegh Hedayat'] },
+  { label: 'Persian fiction', names: ['Sadegh Hedayat'] },
+  { label: 'Persian poetry', persian: 'شعر فارسی', names: ["Sa'di", 'Khayyam', 'Ferdowsi', 'Hafez'] },
   { label: 'Russian literature', names: ['Fyodor Dostoevsky', 'Leo Tolstoy', 'Maxim Gorky', 'Mikhail Bulgakov', 'Anton Chekhov'] },
   { label: 'Other fiction and essays', names: ['Albert Camus', 'Cormac McCarthy', 'Milan Kundera', 'Charles Bukowski', 'Franz Kafka', 'Gabriel García Márquez', 'Émile Zola'] },
   { label: 'Philosophy and psychology', names: ['Friedrich Nietzsche', 'Jordan Peterson'] }
