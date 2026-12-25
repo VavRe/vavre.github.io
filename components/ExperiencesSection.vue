@@ -25,7 +25,7 @@
           <a href="https://www.ramonai.shop" class="professor">RamonAI, ModAI App</a>
         </p>
         <ul class="space-y-1 list-disc list-inside">
-          <li>Built semantic multimodal search across millions of Instagram fashion pages for ModAI, using Elasticsearch and Milvus.</li>
+          <li>Built multimodal semantic search for ModAI using Elasticsearch and Milvus to search the images and text of millions of Instagram fashion pages.</li>
           <li>Developed RamonAI, an agentic assistant for businesses, with LangGraph and retrieval-augmented generation.</li>
           <li>Fine-tuned language and vision-language models, served them with vLLM and TGI, and monitored production pipelines with Prometheus and Grafana.</li>
           <li>Maintained the shared GitLab repository for a team of seven or more contributors.</li>
