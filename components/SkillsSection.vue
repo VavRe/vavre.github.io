@@ -24,7 +24,7 @@ const areas = [
   },
   {
     title: 'Tweaking and evaluating LLMs',
-    note: 'I build the tools and harnesses around models, including RamonAI’s agentic assistant for businesses. I co-founded QorfeChi, where we automate business workflows with AI. The platform now hosts 100+ active businesses. In my research, I build benchmarks to test what LLMs can do and how they behave. For safety and interpretability research, I steer internal activations and see what changes in the answer.',
+    note: 'I have used them extensively in both academia and industry. QorfeChi, which I co-founded, hosts 100+ active businesses. In my research, I build benchmarks for LLM behavior and capabilities and use activation steering to study how models produce their answers.',
     tags: ['LangGraph', 'PyTorch', 'HarnessEngineering', 'Benchmarking', 'Safety', 'ActivationSteering', 'Interpretability']
   },
   { title: 'Working in non-conventional situations', note: 'Big teams across social science, policy, management, and engineering have taught me to ask what “simple” means in each field. I’m usually the optimist who thinks we can still make Friday.', tags: ['AcrossCultures', 'TightDeadlines', 'StayCurious'] },
