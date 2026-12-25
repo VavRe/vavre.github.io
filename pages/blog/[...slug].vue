@@ -154,7 +154,7 @@ const formatDate = (date) => {
 .reading-post .blog-article h1 {
   margin-bottom: 10px;
   color: var(--ink);
-  font: 500 clamp(2.1rem, 5vw, 3.2rem)/1.08 var(--serif);
+  font: 600 clamp(2.1rem, 5vw, 3.2rem)/1.08 var(--heading-font);
   letter-spacing: -.035em;
   text-wrap: balance;
 }

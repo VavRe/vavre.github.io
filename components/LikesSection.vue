@@ -60,7 +60,7 @@ const books = ['Crime and Punishment', 'The Brothers Karamazov', 'The Death of I
 </script>
 
 <style scoped>
-.corner-heading { color: var(--ink); font: 600 var(--entry-size)/1.4 var(--body-font); }
+.corner-heading { color: var(--ink); font: 600 var(--entry-size)/1.4 var(--heading-font); }
 .shelf-links + .corner-heading { margin-top: 24px; }
 .corner-list > div {
   display: grid;
