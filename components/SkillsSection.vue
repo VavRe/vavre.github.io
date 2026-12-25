@@ -24,11 +24,11 @@ const areas = [
   },
   {
     title: 'Tweaking and evaluating LLMs',
-    note: 'I build the tools and harnesses around models, including RamonAI’s agentic assistant for businesses. I build benchmarks to test what LLMs can do and how they behave. For safety and interpretability research, I steer internal activations and see what changes in the answer.',
+    note: 'I build the tools and harnesses around models, including RamonAI’s agentic assistant for businesses. I co-founded QorfeChi, where we automate business workflows with AI. The platform now hosts 100+ active businesses. In my research, I build benchmarks to test what LLMs can do and how they behave. For safety and interpretability research, I steer internal activations and see what changes in the answer.',
     tags: ['LangGraph', 'PyTorch', 'HarnessEngineering', 'Benchmarking', 'Safety', 'ActivationSteering', 'Interpretability']
   },
   { title: 'Working in non-conventional situations', note: 'Big teams across social science, policy, management, and engineering have taught me to ask what “simple” means in each field. I’m usually the optimist who thinks we can still make Friday.', tags: ['AcrossCultures', 'TightDeadlines', 'StayCurious'] },
-  { title: 'Web design', retired: true, note: 'I only come out of retirement when something on this page is two pixels off. (Of course Codex and Claude do the job.)', tags: ['JavaScript', 'Alpine.js', 'PHP', 'Python', 'Laravel', 'Vue', 'CSS'] }
+  { title: 'Web design & development', retired: true, note: 'I only come out of retirement when something on this page is two pixels off. (Of course Codex and Claude do the job.)', tags: ['JavaScript', 'Alpine.js', 'PHP', 'Python', 'Laravel', 'Vue', 'CSS'] }
 ]
 </script>
 
