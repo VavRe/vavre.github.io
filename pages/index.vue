@@ -24,7 +24,7 @@
               <img src="/khaneh-boroojerdi-ha.svg" width="620" height="379"
                    alt="Outline of the pierced roof lantern, arched vents and earthen terrace of Khaneh Boroojerdi-ha.">
               <figcaption>
-                <span>Khaneh Boroojerdi-ha, Kashan</span>
+                <span><a href="https://en.wikipedia.org/wiki/Borujerdi_House">Khaneh Boroojerdi-ha</a>, Kashan</span>
                 <span lang="fa" dir="rtl">خانهٔ بروجردی‌ها، کاشان</span>
               </figcaption>
             </figure>
