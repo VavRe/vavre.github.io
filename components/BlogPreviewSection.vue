@@ -2,7 +2,7 @@
   <section id="blog" class="profile-panel" tabindex="-1">
     <div>
       <div class="flex items-center justify-between mb-6">
-        <h2 class="section-title flex-1 !mb-0 mr-4">Latest Blog Posts</h2>
+        <ProfileSectionTitle section-id="blog" class="flex-1 !mb-0 mr-4" />
         <NuxtLink to="/blog" class="text-sm font-medium text-primary-600 hover:text-primary-800 transition-colors">
           View all <span aria-hidden="true">→</span>
         </NuxtLink>

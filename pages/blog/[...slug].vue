@@ -1,5 +1,5 @@
 <template>
-  <div :class="data?.illustration ? 'profile-page reading-post' : 'min-h-screen bg-gray-100'">
+  <div :class="data?.byline || data?.illustration ? 'profile-page reading-post' : 'min-h-screen bg-gray-100'">
     <!-- Horizontal Navbar -->
     <nav class="fixed top-0 left-0 z-50 w-full bg-white/90 backdrop-blur-md shadow-md">
       <div class="container mx-auto px-4 py-4 flex items-center justify-between">
@@ -28,8 +28,8 @@
 
       <!-- Article -->
       <article class="blog-article relative p-8 border rounded-lg shadow-md bg-gradient-to-br from-white to-primary-50/50 backdrop-blur-md bg-opacity-70 border-primary-100">
-        <div v-if="!data?.illustration" class="circle-deep-green w-60 h-60 rounded-full absolute z-[-1] -top-20 right-0 transform translate-x-1/4"></div>
-        <div v-if="!data?.illustration" class="circle-deep-green w-40 h-40 rounded-full absolute z-[-1] bottom-10 left-0 transform -translate-x-1/4"></div>
+        <div v-if="!data?.byline && !data?.illustration" class="circle-deep-green w-60 h-60 rounded-full absolute z-[-1] -top-20 right-0 transform translate-x-1/4"></div>
+        <div v-if="!data?.byline && !data?.illustration" class="circle-deep-green w-40 h-40 rounded-full absolute z-[-1] bottom-10 left-0 transform -translate-x-1/4"></div>
         
         <div class="relative z-10">
           <!-- Header -->

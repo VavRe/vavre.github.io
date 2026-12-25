@@ -1,7 +1,7 @@
 <template>
   <section id="honors" class="profile-panel" tabindex="-1">
     <div>
-      <h2 class="section-title">Honors & Awards</h2>
+      <ProfileSectionTitle section-id="honors" />
       <ul class="space-y-2 list-disc list-inside">
         <li>Outstanding Paper Award at <a href="https://teias.institute/frontiers-2025/" class="professor">Frontiers 2025</a> symposium, Tehran</li>
         <li>Ranked <span class="font-bold">2nd</span> in <span class="font-semibold">Nationwide</span> Graduate Level University Entrance Test of <span class="font-bold">Information Technology</span></li>

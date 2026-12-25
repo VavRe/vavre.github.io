@@ -1,8 +1,17 @@
 <template>
   <section id="publications" class="profile-panel" tabindex="-1">
     <div>
-      <h2 class="section-title">Publications</h2>
+      <ProfileSectionTitle section-id="publications" />
       
+
+      <div class="mb-4 pb-4 border-b border-gray-300">
+        <h3 class="text-base font-bold text-primary-800">
+          <a class="insist" href="https://arxiv.org/abs/2611.35877">“@Grok Put Her in a Bunny Suit:” An Empirical Analysis of Non-Consensual Synthetic Intimate Imagery on X</a>
+        </h3>
+        <p class="text-gray-600">Accepted at AAAI ICWSM 2027</p>
+        <p class="italic text-gray-700">Nicolò Fontana<sup>*</sup>, <strong>Vahid Rahimzadeh<sup>*</sup></strong>, Savvas Zannettou</p>
+        <p class="text-sm text-gray-600"><sup>*</sup>Joint first authors</p>
+      </div>
 
       <div class="mb-4 pb-4 border-b border-gray-300">
         <h3 class="text-base font-bold"><span class="text-primary-800">Expectation, Backlash, Recovery, and Excitement: How Model Releases Shape Reddit Perceptions of Conversational AI Systems</span></h3>

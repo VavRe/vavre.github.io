@@ -1,7 +1,7 @@
 <template>
   <section id="skills" class="profile-panel" tabindex="-1">
     <div>
-      <h2 class="section-title">Skills</h2>
+      <ProfileSectionTitle section-id="skills" />
       <div class="flex flex-wrap gap-2 [&>span]:border [&>span]:border-primary-200 [&>span]:px-2 [&>span]:py-1 [&>span]:rounded-md">
         <span>Large Language Models</span>
         <span>Vision Language Models</span>

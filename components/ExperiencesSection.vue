@@ -1,7 +1,7 @@
 <template>
   <section id="experiences" class="profile-panel" tabindex="-1">
     <div>
-      <h2 class="section-title">Notable Experiences</h2>
+      <ProfileSectionTitle section-id="experiences" />
       
       <div class="mb-8">
         <h3 class="flex items-center justify-between text-base font-semibold">

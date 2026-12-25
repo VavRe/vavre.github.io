@@ -1,7 +1,7 @@
 <template>
   <section id="education" class="profile-panel" tabindex="-1">
     <div>
-      <h2 class="section-title">Education</h2>
+      <ProfileSectionTitle section-id="education" />
       
       <div class="mb-5">
         <h3 class="flex items-center justify-between text-lg font-semibold">

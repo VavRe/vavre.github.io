@@ -1,7 +1,7 @@
 <template>
   <section id="services" class="profile-panel" tabindex="-1">
     <div>
-      <h2 class="section-title">Services</h2>
+      <ProfileSectionTitle section-id="services" />
       
       <ul class="grid sm:grid-cols-2 gap-x-6 gap-y-3 list-disc list-inside">
         <li><span class="font-semibold">EMNLP 2026:</span> Area Chair</li>

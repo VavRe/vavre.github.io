@@ -31,11 +31,14 @@
           <li v-for="section in sections" :key="section.id">
             <a :href="'#' + section.id"
                :aria-current="activeSection === section.id ? 'location' : undefined"
-               @click="menuOpen = false">{{ section.label }}</a>
+               @click="menuOpen = false">
+              <span>{{ section.label }}</span>
+              <span class="nav-translation"><span aria-hidden="true">/</span> <bdi lang="fa" dir="rtl">{{ section.persian }}</bdi></span>
+            </a>
           </li>
         </ul>
       </nav>
-      <p id="blog" class="profile-copyright"><NuxtLink to="/blog">Blog archive</NuxtLink> · © {{ new Date().getFullYear() }} Vahid Rahimzadeh</p>
+      <p class="profile-copyright">© {{ new Date().getFullYear() }} Vahid Rahimzadeh</p>
     </div>
   </aside>
 </template>

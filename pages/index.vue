@@ -8,38 +8,58 @@
         <header id="about" class="profile-panel about-panel" tabindex="-1">
           <div class="about-heading">
             <div class="research-intro">
-              <p class="affiliation"><a href="https://cysafelab.org/">CySafe Lab</a><span aria-hidden="true">/</span>TU Delft</p>
-              <h2>When does knowing better change what we do?</h2>
-              <p class="intro-bio">
-                I’m Vahid, a reader from Kashan, Iran, and a PhD candidate in Delft.
-                Some of my favorite novels let me see a bad decision forming long before
-                a character makes it. In my research on conversational AI, I ask a related
-                question. When a system can describe the harm its advice might cause,
-                does that change the advice it gives?
+              <p class="affiliation">
+                <a href="https://cysafelab.org/">CySafe Lab</a>
+                <span aria-hidden="true">/</span>
+                TU Delft
               </p>
-              <div class="about-actions">
-                <a class="journey-link" href="#questions">Explore my questions <span aria-hidden="true">↓</span></a>
-                <a class="publications-link" href="#publications">Publications</a>
-                <a class="cv-link" href="/CV_Vahid_Rahimzadeh_Sep_2026.pdf" download>CV <span aria-hidden="true">↓</span></a>
-              </div>
+              <h2>Safety in <span class="whitespace-nowrap">human–AI</span> interaction</h2>
+              <p class="supervision">
+                I’m a PhD candidate supervised by
+                <a class="professor" href="https://zsavvas.github.io/">Dr.&nbsp;Savvas Zannettou</a>
+                and <a class="professor" href="https://zhauniarovich.com/">Dr.&nbsp;Yury Zhauniarovich</a>.
+              </p>
             </div>
-            <figure class="home-place">
-              <img src="/khaneh-boroojerdi-ha.jpg" width="1280" height="853"
-                   alt="Across the courtyard pool at Khaneh Boroojerdi-ha, two windcatchers rise above the summer hall.">
+            <figure class="courtyard">
+              <img src="/khaneh-boroojerdi-ha.svg" width="620" height="379"
+                   alt="Outline of the pierced roof lantern, arched vents and stepped roof of Khaneh Boroojerdi-ha.">
               <figcaption>
-                <span lang="fa" dir="rtl">خانهٔ بروجردی‌ها، کاشان</span>
                 <span>Khaneh Boroojerdi-ha, Kashan</span>
-                <small>Photo by <a href="https://commons.wikimedia.org/wiki/File:Borujerdi_House,_Kashan.jpg">reibai</a>
-                  · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small>
+                <span lang="fa" dir="rtl">خانهٔ بروجردی‌ها، کاشان</span>
               </figcaption>
             </figure>
           </div>
+
+          <div class="about-copy">
+            <p>
+              I study how people interact with conversational AI, how they perceive it, and how it affects
+              them. I also study how these systems behave, with the goal of making those interactions
+              safer. My background in engineering and my experience as an AI/software engineer shape
+              how I approach these questions.
+            </p>
+            <p>
+              My work has been published at ACL, EMNLP, NAACL, and AAAI ICWSM. I also serve as an
+              area chair, session chair, and reviewer for conferences including ACL, EMNLP, NeurIPS,
+              AAAI, and ECIR.
+            </p>
+            <p>
+              I’m from Kashan, Iran. I enjoy classic literature, especially Persian and Russian literature,
+              and I was once a Dota 2 Immortal—a title I wear with mixed pride. If something here
+              interests you, please <a class="professor" href="mailto:vahyd@live.com">get in touch</a>.
+            </p>
+          </div>
+          <div class="about-actions">
+            <a class="cv-link" href="/CV_Vahid_Rahimzadeh_Sep_2026.pdf" download>
+              Download CV <span aria-hidden="true">↓</span>
+            </a>
+            <a class="publications-link" href="#publications">Publications <span aria-hidden="true">↘</span></a>
+          </div>
         </header>
 
-        <ResearchQuestions />
-        <PublicationsSection />
         <NewsSection />
+        <BlogPreviewSection />
         <EducationSection />
+        <PublicationsSection />
         <ExperiencesSection />
         <ServicesSection />
         <HonorsSection />
@@ -51,6 +71,8 @@
 </template>
 
 <script setup>
+import { profileSections as sections } from '~/data/profileSections'
+
 useHead({
   title: 'Vahid Rahimzadeh | CySafe Lab, TU Delft',
   htmlAttrs: { lang: 'en' },
@@ -60,18 +82,6 @@ useHead({
   }]
 })
 
-const sections = [
-  { id: 'about', label: 'About me' },
-  { id: 'questions', label: 'Research questions' },
-  { id: 'publications', label: 'Publications' },
-  { id: 'news', label: 'News' },
-  { id: 'education', label: 'Education' },
-  { id: 'experiences', label: 'Experiences' },
-  { id: 'services', label: 'Services' },
-  { id: 'honors', label: 'Honors and awards' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'interests', label: 'Reading & interests' }
-]
 const activeSection = ref('about')
 let sectionElements = []
 let frame = 0
