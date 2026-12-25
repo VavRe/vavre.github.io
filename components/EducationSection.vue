@@ -4,7 +4,7 @@
       <ProfileSectionTitle section-id="education" />
       
       <div class="mb-5">
-        <h3 class="flex items-center justify-between text-lg font-semibold">
+        <h3 class="flex items-center justify-between text-base font-semibold">
           <span class="text-primary-800">Ph.D. in Artificial Intelligence</span>
           <span class="px-2 py-1 text-sm font-light border rounded text-primary-500 border-primary-200">Oct 2025 - Present</span>
         </h3>
@@ -14,7 +14,7 @@
       </div>
 
       <div class="pt-4 mb-5 border-t border-gray-300">
-        <h3 class="flex items-center justify-between text-lg font-semibold">
+        <h3 class="flex items-center justify-between text-base font-semibold">
           <span class="text-primary-800">Machine Learning Summer School (MLSS 2026)</span>
           <span class="px-2 py-1 text-sm font-light border rounded text-primary-500 border-primary-200">Aug - Sep 2026</span>
         </h3>
@@ -24,7 +24,7 @@
       </div>
 
       <div class="pt-4 mb-5 border-t border-gray-300">
-        <h3 class="flex items-center justify-between text-lg font-semibold">
+        <h3 class="flex items-center justify-between text-base font-semibold">
           <span class="text-primary-800">M.Sc. in Information Technology Engineering</span>
           <span class="px-2 py-1 text-sm font-light border rounded text-primary-500 border-primary-200">Sep 2022 - Aug 2025</span>
         </h3>
@@ -35,7 +35,7 @@
       </div>
 
       <div class="pt-4 border-t border-gray-300">
-        <h3 class="flex items-center justify-between text-lg font-semibold">
+        <h3 class="flex items-center justify-between text-base font-semibold">
           <span class="text-primary-800">B.Sc. in Mechatronics, Automation & Robotics</span>
           <span class="px-2 py-1 text-sm font-light border rounded text-primary-500 border-primary-200">Sep 2016 - Sep 2021</span>
         </h3>

@@ -58,6 +58,7 @@ const itemsPerPage = 4
 
 const newsItems = [
   { date: 'Nov 2026', content: 'Our <a class="insist" href="https://arxiv.org/abs/2611.35877">study of non-consensual synthetic intimate imagery on X</a> is on arXiv and has been accepted at <b>AAAI ICWSM 2027</b>.' },
+  { date: 'Oct 2026', content: 'Two days before my first PhD anniversary, I passed my go/no-go. I’m officially a <b>PhD candidate</b>!' },
   { date: 'Aug 2026', content: 'Our paper <b>Expectation, Backlash, Recovery, and Excitement: How Model Releases Shape Reddit Perceptions of Conversational AI Systems</b> accepted to <b>EMNLP 2026</b> Main Conference &mdash; explore the <a class="insist" href="/p/upai">interactive paper companion</a>' },
   { date: 'Apr 2026', content: 'Our paper <b>Synthia: Scalable Grounded Persona Generation from Social Media Data</b> accepted to <b>ACL 2026</b> Main Conference' },
   { date: 'Nov 2025', content: 'Achieved IELTS Academic score of 8.5/9.0' },

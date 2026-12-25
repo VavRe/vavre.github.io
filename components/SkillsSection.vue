@@ -2,48 +2,36 @@
   <section id="skills" class="profile-panel" tabindex="-1">
     <ProfileSectionTitle section-id="skills" />
     <dl class="skill-areas">
-      <div>
-        <dt>Computational social science</dt>
+      <div v-for="area in areas" :key="area.title" :class="{ retired: area.retired }">
+        <dt class="entry-title">{{ area.title }} <span v-if="area.retired" class="status-tag">Obsolete</span></dt>
         <dd>
-          I combine human annotation with automated analysis of social media posts.
-          In our <a class="insist" href="/p/upai/">Reddit study</a>, we measured how sentiment
-          and discussion topics changed around model releases.
-        </dd>
-      </div>
-      <div>
-        <dt>Model training and evaluation</dt>
-        <dd>
-          I use Python and PyTorch to fine-tune language and vision-language models.
-          For <a class="insist" href="https://aclanthology.org/2025.naacl-long.631/">PerCul</a>,
-          we tested how well models interpret cultural cues in Persian stories.
-        </dd>
-      </div>
-      <div>
-        <dt>Information retrieval</dt>
-        <dd>
-          I build keyword and embedding search with Elasticsearch and Milvus.
-          I’ve also taught students how to evaluate retrieval methods in a conversational
-          question-answering system.
-        </dd>
-      </div>
-      <div>
-        <dt>Production engineering</dt>
-        <dd>
-          At RamonAI, I deployed models with vLLM and TGI, monitored services with
-          Prometheus and Grafana, and maintained the engineering team’s GitLab repository.
+          <p>{{ area.note }}</p>
+          <ul class="tags">
+            <li v-for="tag in area.tags" :key="tag"><span aria-hidden="true">#</span>{{ tag }}</li>
+          </ul>
         </dd>
       </div>
     </dl>
   </section>
 </template>
 
+<script setup>
+const areas = [
+  { title: 'Big data processing', note: 'I clean text by the million and build graphs to see which ideas keep turning up together.', tags: ['Python', 'pandas', 'Parquet', 'NetworkX', 'igraph'] },
+  { title: 'Big data analysis', note: 'At RamonAI I built search for people looking for one good result. In my Reddit research I wanted to know what kept coming up across thousands of posts.', tags: ['Elasticsearch', 'Milvus', 'SemanticSearch', 'SentimentAnalysis'] },
+  { title: 'Tweaking LLMs', note: 'I build assistants, fine-tune models, and steer their internal activations to see what changes in the answer.', tags: ['LangGraph', 'PyTorch', 'FineTuning', 'ActivationSteering', 'Interpretability'] },
+  { title: 'Working in weird situations', note: 'Big teams across social science, policy, management, and engineering have taught me to ask what “simple” means in each field. I’m usually the optimist who thinks we can still make Friday.', tags: ['AcrossCultures', 'TightDeadlines', 'StayCurious'] },
+  { title: 'Web design', retired: true, note: 'I only come out of retirement when something on this page is two pixels off.', tags: ['Laravel', 'Vue', 'CSS'] }
+]
+</script>
+
 <style scoped>
-.skill-areas {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
-  gap: 20px 32px;
-}
+.skill-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 20px 32px; }
 .skill-areas > div { padding-top: 12px; border-top: 1px solid var(--line); }
-.skill-areas dt { color: var(--ink); font: 600 1.15rem/1.3 var(--serif); }
-.skill-areas dd { margin-top: 6px; font-size: .95rem; line-height: 1.6; }
+.skill-areas dd { margin-top: 5px; font-size: .95rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .25rem .7rem; margin-top: .5rem; color: var(--glaze); font-size: .8rem; }
+.tags span { color: var(--muted); }
+.retired { grid-column: 1 / -1; color: #60605e; }
+.retired .tags { color: inherit; }
+.status-tag { margin-inline-start: .4em; padding: .12em .55em; border: 1px solid #d5d5d2; border-radius: 3px; background: #efefed; color: #545452; font: 500 .72rem/1.35 var(--body-font); }
 </style>

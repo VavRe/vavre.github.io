@@ -3,6 +3,9 @@
 @tailwind utilities;
 
 :root {
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --entry-size: 1rem;
+  --body-font: system-ui, sans-serif;
   scroll-behavior: smooth;
   font-size: 16px;
 }
@@ -30,7 +33,6 @@ body { min-height: 100vh; overflow-x: clip; }
   --clay: #895438;
   --line: #dcdcd1;
   --paper: #fffefa;
-  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   min-height: 100vh;
   color: var(--text);
   background: #f3f2ec;
@@ -359,4 +361,10 @@ body { min-height: 100vh; overflow-x: clip; }
 
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
+}
+
+body { font-family: var(--body-font); }
+h1, h2 { font-family: var(--serif); }
+.profile-panel h3, .profile-panel .entry-title {
+  font: 600 var(--entry-size)/1.4 var(--body-font);
 }

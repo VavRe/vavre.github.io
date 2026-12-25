@@ -40,7 +40,7 @@
             <p>
               My work has been published at ACL, EMNLP, NAACL, and AAAI ICWSM. I also serve as an
               area chair, session chair, and reviewer for conferences including ACL, EMNLP, NeurIPS,
-              AAAI, and ECIR.
+              AAAI, ECIR, and ICWSM.
             </p>
             <p>
               I’m from Kashan, Iran. I enjoy classic literature, especially Persian and Russian literature.

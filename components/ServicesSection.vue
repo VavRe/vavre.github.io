@@ -1,16 +1,17 @@
 <template>
   <section id="services" class="profile-panel" tabindex="-1">
-    <div>
-      <ProfileSectionTitle section-id="services" />
-      
-      <ul class="grid sm:grid-cols-2 gap-x-6 gap-y-3 list-disc list-inside">
-        <li><span class="font-semibold">EMNLP 2026:</span> Area Chair</li>
-        <li><span class="font-semibold">ACL 2026:</span> Session Chair</li>
-        <li><span class="font-semibold">NeurIPS 2026:</span> Reviewer</li>
-        <li><span class="font-semibold">ECIR 2025-2026:</span> Organizing Volunteer & PC Member</li>
-        <li><span class="font-semibold">ACL 2025:</span> Reviewer</li>
-        <li><span class="font-semibold">AAAI 2025:</span> Reviewer</li>
-      </ul>
-    </div>
+    <ProfileSectionTitle section-id="services" />
+    <dl class="service-list">
+      <div><dt>Chairing</dt><dd>Area chair at EMNLP 2026 · Session chair at ACL 2026</dd></div>
+      <div><dt>Peer review</dt><dd>ICWSM 2027 · NeurIPS 2026 · ACL 2025 · AAAI 2025</dd></div>
+      <div><dt>Program committee</dt><dd>ECIR 2025–2026</dd></div>
+      <div><dt>Organizing volunteer</dt><dd>CCS 2026 · ECIR 2025–2026</dd></div>
+    </dl>
   </section>
 </template>
+
+<style scoped>
+.service-list > div { display: grid; grid-template-columns: minmax(9rem, 1fr) 3fr; gap: 4px 20px; padding: 10px 0; border-top: 1px solid var(--line); }
+.service-list dt { font-weight: 600; }
+@media (max-width: 520px) { .service-list > div { grid-template-columns: 1fr; } }
+</style>

@@ -525,7 +525,7 @@ onUnmounted(() => {
 }
 
 .headline {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--serif);
 }
 
 .glass-panel {
