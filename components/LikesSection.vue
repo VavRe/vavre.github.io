@@ -34,7 +34,15 @@
       </div>
       <div>
         <dt>Dota 2</dt>
-        <dd>I was once a Dota 2 Immortal—a title I wear with mixed pride.</dd>
+        <dd>I was once a Dota 2 Immortal. I’m the guy spamming Pudge hooks out of the fog, just in case someone needed a butcher xd</dd>
+      </div>
+      <div>
+        <dt>GTA VI</dt>
+        <dd>Finished it. My save file is under peer review.</dd>
+      </div>
+      <div>
+        <dt>3D printing</dt>
+        <dd>I’m trying to get my prints good enough to be a public embarrassment. So far, they’re a private one.</dd>
       </div>
     </dl>
   </section>
