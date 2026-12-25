@@ -17,6 +17,7 @@
         <dd>
           <ul class="inline-list">
             <li v-for="book in books" :key="book"><cite>{{ book }}</cite></li>
+            <li><cite>Childhood</cite> by Maxim Gorky</li>
           </ul>
         </dd>
       </div>
