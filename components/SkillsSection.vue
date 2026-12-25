@@ -17,11 +17,18 @@
 
 <script setup>
 const areas = [
-  { title: 'Big data processing', note: 'I clean text by the million and build graphs to see which ideas keep turning up together.', tags: ['Python', 'pandas', 'Parquet', 'NetworkX', 'igraph'] },
-  { title: 'Big data analysis', note: 'At RamonAI I built search for people looking for one good result. In my Reddit research I wanted to know what kept coming up across thousands of posts.', tags: ['Elasticsearch', 'Milvus', 'SemanticSearch', 'SentimentAnalysis'] },
-  { title: 'Tweaking LLMs', note: 'I build assistants, fine-tune models, and steer their internal activations to see what changes in the answer.', tags: ['LangGraph', 'PyTorch', 'FineTuning', 'ActivationSteering', 'Interpretability'] },
-  { title: 'Working in weird situations', note: 'Big teams across social science, policy, management, and engineering have taught me to ask what “simple” means in each field. I’m usually the optimist who thinks we can still make Friday.', tags: ['AcrossCultures', 'TightDeadlines', 'StayCurious'] },
-  { title: 'Web design', retired: true, note: 'I only come out of retirement when something on this page is two pixels off.', tags: ['Laravel', 'Vue', 'CSS'] }
+  {
+    title: 'Making sense of big data in text and graph form',
+    note: 'For ModAI, I built search across millions of Instagram fashion pages using their images and text. In my research, I map which ideas show up together in social media posts and track how the conversation changes over time.',
+    tags: ['NATS', 'Kafka', 'PostgreSQL', 'Redis', 'DuckDB', 'Python', 'NetworkX', 'igraph', 'Elasticsearch', 'Milvus']
+  },
+  {
+    title: 'Tweaking LLMs',
+    note: 'I build the tools and harnesses around models, including RamonAI’s agentic assistant for businesses. For safety and interpretability research, I steer internal activations and see what changes in the answer.',
+    tags: ['LangGraph', 'PyTorch', 'HarnessEngineering', 'Safety', 'ActivationSteering', 'Interpretability']
+  },
+  { title: 'Working in non-conventional situations', note: 'Big teams across social science, policy, management, and engineering have taught me to ask what “simple” means in each field. I’m usually the optimist who thinks we can still make Friday.', tags: ['AcrossCultures', 'TightDeadlines', 'StayCurious'] },
+  { title: 'Web design', retired: true, note: 'I only come out of retirement when something on this page is two pixels off. (Of course Codex and Claude do the job.)', tags: ['JavaScript', 'Alpine.js', 'PHP', 'Python', 'Laravel', 'Vue', 'CSS'] }
 ]
 </script>
 
@@ -31,7 +38,7 @@ const areas = [
 .skill-areas dd { margin-top: 5px; font-size: .95rem; }
 .tags { display: flex; flex-wrap: wrap; gap: .25rem .7rem; margin-top: .5rem; color: var(--glaze); font-size: .8rem; }
 .tags span { color: var(--muted); }
-.retired { grid-column: 1 / -1; color: #60605e; }
+.retired { color: #60605e; }
 .retired .tags { color: inherit; }
 .status-tag { margin-inline-start: .4em; padding: .12em .55em; border: 1px solid #d5d5d2; border-radius: 3px; background: #efefed; color: #545452; font: 500 .72rem/1.35 var(--body-font); }
 </style>
